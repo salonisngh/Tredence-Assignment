@@ -1,4 +1,4 @@
-# Self-Pruning Neural Network — Tredence AI Engineer Case Study
+# Self-Pruning Neural Network 
 
 A feed-forward neural network for CIFAR-10 that learns to prune itself *during* training. Each weight is multiplied by a learnable sigmoid gate; an L1 penalty on the gates drives most of them to zero, yielding a sparse network with no post-training pruning step.
 
